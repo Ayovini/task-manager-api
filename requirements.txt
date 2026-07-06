@@ -1,0 +1,7 @@
+# task-manager-api usa apenas a biblioteca padrão do Python 3.11+
+# Nenhuma instalação necessária!
+
+# Para rodar:
+#   python main.py
+#
+# A API sobe em http://localhost:8000

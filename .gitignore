@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+
+# Banco de dados gerado ao rodar
+tasks.db
+
+# VS Code
+.vscode/
+
+# Sistema
+.DS_Store
+Thumbs.db
